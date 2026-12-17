@@ -14,7 +14,8 @@ const MassAPI = {
   },
   getWeekSchedule: async (parishId: string, date: string) => {
     const response = await apiInstance.request({
-      url: `mass/week?parishId=${parishId}&date=${date}`,
+      url: 'mass/admin/week',
+      params: { parishId, date },
       method: 'GET',
     });
 

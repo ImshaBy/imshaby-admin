@@ -1,4 +1,8 @@
 
+## Расписание
+
+Админка получает расписание прихода через `GET /api/mass/admin/week` с параметрами `parishId` и `date`. Для запроса нужен токен пользователя с ролью Admin или Volunteer. В ответе поле `langCode` задаёт язык каждой Імшы.
+
 ## Проверки
 
 - `npm run build` — проверка TypeScript и production-сборка Vite.
